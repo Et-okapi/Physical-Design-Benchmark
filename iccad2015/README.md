@@ -1,0 +1,1 @@
+This is a modified version of ICCAD 2015 contest benchmarks with simplified SDC files, as OpenTimer does not yet support some of the SDC syntax. These benchmarks can be used by DREAMPlace 4.0 for timing-driven placement optimization. 

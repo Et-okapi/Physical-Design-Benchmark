@@ -1,0 +1,492 @@
+VERSION 5.8 ;
+BUSBITCHARS "[]" ;
+DIVIDERCHAR "/" ;
+UNITS
+   DATABASE MICRONS 1000 ;
+END UNITS
+
+MACRO ms00f80
+   CLASS CORE ;
+   FOREIGN ms00f80 ;
+   ORIGIN 0 0 ;
+   SIZE 1.6 BY 2 ;
+   SYMMETRY X Y R90 ;
+   SITE core ;
+   PIN o
+      DIRECTION OUTPUT ;
+      PORT 
+         LAYER metal2 ;
+             RECT 0.05 0.5 0.15 1.5 ;
+      END
+   END o
+
+   PIN ck
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.45 0.5 0.55 1.5 ;
+      END
+   END ck
+
+   PIN d
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 1.05 0.5 1.15 1.5 ;
+      END
+   END d
+
+END ms00f80
+
+MACRO in01f01
+   CLASS CORE ;
+   FOREIGN in01f01 ;
+   ORIGIN 0 0 ;
+   SIZE 0.4 BY 2 ;
+   SYMMETRY X Y R90 ;
+   SITE core ;
+   PIN o
+      DIRECTION OUTPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.05 0.5 0.15 1.5 ;
+      END
+   END o
+
+   PIN a
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.25 0.5 0.35 1.5 ;
+      END
+   END a
+
+END in01f01
+
+MACRO na02f01
+   CLASS CORE ;
+   FOREIGN na02f01 ;
+   ORIGIN 0 0 ;
+   SIZE 0.8 BY 2 ;
+   SYMMETRY X Y R90 ;
+   SITE core ;
+   PIN o
+      DIRECTION OUTPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.05 0.5 0.15 1.5 ;
+      END
+   END o
+
+   PIN a
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.25 0.5 0.35 1.5 ;
+      END
+   END a
+
+   PIN b
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.45 0.5 0.55 1.5 ;
+      END
+   END b
+
+END na02f01
+
+MACRO no02f01
+   CLASS CORE ;
+   FOREIGN no02f01 ;
+   ORIGIN 0 0 ;
+   SIZE 0.8 BY 2 ;
+   SYMMETRY X Y R90 ;
+   SITE core ;
+   PIN o
+      DIRECTION OUTPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.05 0.5 0.15 1.5 ;
+      END
+   END o
+
+   PIN a
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.25 0.5 0.35 1.5 ;
+      END
+   END a
+
+   PIN b
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.45 0.5 0.55 1.5 ;
+      END
+   END b
+
+END no02f01
+
+MACRO oa12f01
+   CLASS CORE ;
+   FOREIGN oa12f01 ;
+   ORIGIN 0 0 ;
+   SIZE 1.2 BY 2 ;
+   SYMMETRY X Y R90 ;
+   SITE core ;
+   PIN o
+      DIRECTION OUTPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.05 0.5 0.15 1.5 ;
+      END
+   END o
+
+   PIN a
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.25 0.5 0.35 1.5 ;
+      END
+   END a
+
+   PIN b
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.65 0.5 0.75 1.5 ;
+      END
+   END b
+
+   PIN c
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.85 0.5 0.95 1.5 ;
+      END
+   END c
+
+END oa12f01
+
+MACRO na04m01
+   CLASS CORE ;
+   FOREIGN na04m01 ;
+   ORIGIN 0 0 ;
+   SIZE 1.6 BY 2 ;
+   SYMMETRY X Y R90 ;
+   SITE core ;
+   PIN o
+      DIRECTION OUTPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.05 0.5 0.15 1.5 ;
+      END
+   END o
+
+   PIN a
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.25 0.5 0.35 1.5 ;
+      END
+   END a
+
+   PIN b
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.65 0.5 0.75 1.5 ;
+      END
+   END b
+
+   PIN c
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.85 0.5 0.95 1.5 ;
+      END
+   END c
+
+   PIN d
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 1.25 0.5 1.35 1.5 ;
+      END
+   END d
+
+END na04m01
+
+MACRO ao12f01
+   CLASS CORE ;
+   FOREIGN ao12f01 ;
+   ORIGIN 0 0 ;
+   SIZE 1.2 BY 2 ;
+   SYMMETRY X Y R90 ;
+   SITE core ;
+   PIN o
+      DIRECTION OUTPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.05 0.5 0.15 1.5 ;
+      END
+   END o
+
+   PIN a
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.25 0.5 0.35 1.5 ;
+      END
+   END a
+
+   PIN b
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.65 0.5 0.75 1.5 ;
+      END
+   END b
+
+   PIN c
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.85 0.5 0.95 1.5 ;
+      END
+   END c
+
+END ao12f01
+
+MACRO na03f01
+   CLASS CORE ;
+   FOREIGN na03f01 ;
+   ORIGIN 0 0 ;
+   SIZE 1.2 BY 2 ;
+   SYMMETRY X Y R90 ;
+   SITE core ;
+   PIN o
+      DIRECTION OUTPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.05 0.5 0.15 1.5 ;
+      END
+   END o
+
+   PIN a
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.25 0.5 0.35 1.5 ;
+      END
+   END a
+
+   PIN b
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.65 0.5 0.75 1.5 ;
+      END
+   END b
+
+   PIN c
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.85 0.5 0.95 1.5 ;
+      END
+   END c
+
+END na03f01
+
+MACRO ao22s01
+   CLASS CORE ;
+   FOREIGN ao22s01 ;
+   ORIGIN 0 0 ;
+   SIZE 1.6 BY 2 ;
+   SYMMETRY X Y R90 ;
+   SITE core ;
+   PIN o
+      DIRECTION OUTPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.05 0.5 0.15 1.5 ;
+      END
+   END o
+
+   PIN a
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.25 0.5 0.35 1.5 ;
+      END
+   END a
+
+   PIN b
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.65 0.5 0.75 1.5 ;
+      END
+   END b
+
+   PIN c
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.85 0.5 0.95 1.5 ;
+      END
+   END c
+
+   PIN d
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 1.25 0.5 1.35 1.5 ;
+      END
+   END d
+
+END ao22s01
+
+MACRO oa22f01
+   CLASS CORE ;
+   FOREIGN oa22f01 ;
+   ORIGIN 0 0 ;
+   SIZE 1.6 BY 2 ;
+   SYMMETRY X Y R90 ;
+   SITE core ;
+   PIN o
+      DIRECTION OUTPUT ;
+      PORT 
+         LAYER metal2 ;
+             RECT 0.05 0.5 0.15 1.5 ;
+      END
+   END o
+
+   PIN a
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.25 0.5 0.35 1.5 ;
+      END
+   END a
+
+   PIN b
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.65 0.5 0.75 1.5 ;
+      END
+   END b
+
+   PIN c
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.85 0.5 0.95 1.5 ;
+      END
+   END c
+
+   PIN d
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 1.25 0.5 1.35 1.5 ;
+      END
+   END d
+
+END oa22f01
+
+MACRO no03m01
+   CLASS CORE ;
+   FOREIGN no03m01 ;
+   ORIGIN 0 0 ;
+   SIZE 1.2 BY 2 ;
+   SYMMETRY X Y R90 ;
+   SITE core ;
+   PIN o
+      DIRECTION OUTPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.05 0.5 0.15 1.5 ;
+      END
+   END o
+
+   PIN a
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.25 0.5 0.35 1.5 ;
+      END
+   END a
+
+   PIN b
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.65 0.5 0.75 1.5 ;
+      END
+   END b
+
+   PIN c
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.85 0.5 0.95 1.5 ;
+      END
+   END c
+
+END no03m01
+
+MACRO no04s01
+   CLASS CORE ;
+   FOREIGN no04s01 ;
+   ORIGIN 0 0 ;
+   SIZE 1.6 BY 2 ;
+   SYMMETRY X Y R90 ;
+   SITE core ;
+   PIN o
+      DIRECTION OUTPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.05 0.5 0.15 1.5 ;
+      END
+   END o
+
+   PIN a
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.25 0.5 0.35 1.5 ;
+      END
+   END a
+
+   PIN b
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.65 0.5 0.75 1.5 ;
+      END
+   END b
+
+   PIN c
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 0.85 0.5 0.95 1.5 ;
+      END
+   END c
+
+   PIN d
+      DIRECTION INPUT ;
+      PORT 
+         LAYER metal1 ;
+             RECT 1.25 0.5 1.35 1.5 ;
+      END
+   END d
+
+END no04s01
+
+END LIBRARY
